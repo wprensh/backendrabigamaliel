@@ -292,7 +292,7 @@ funciona igual y solo se ocultan las notificaciones al celular.
 |---|---|
 | `Push__ClavePublica` | Clave pública VAPID (base64url) |
 | `Push__ClavePrivada` | Clave privada VAPID; es secreta |
-| `Push__Asunto` | Contacto del remitente: `mailto:` del colegio o `https://rabigamaliel.edu.co` |
+| `Push__Asunto` | Contacto del remitente: `mailto:` del colegio o `https://rabigamaliel.org` |
 
 ### Correo
 
@@ -328,7 +328,7 @@ Variables de entorno (definidas en `render.yaml`):
 | `ConnectionStrings__DefaultConnection` | Cadena de conexión de PostgreSQL (Neon) |
 | `Administracion__ClaveApi` | Clave de emergencia y de la configuración inicial; también deriva la firma de los tokens |
 | `Autenticacion__ClaveFirma` | Opcional: clave propia para firmar los tokens (mínimo 32 caracteres) |
-| `Cors__OrigenesPermitidos__0` | Sitio que puede llamar a la API (`https://wprensh.github.io`) |
+| `Cors__OrigenesPermitidos__0..2` | Sitios que pueden llamar a la API (`https://wprensh.github.io`, `https://rabigamaliel.org`, `https://www.rabigamaliel.org`) |
 | `Database__AplicarMigraciones` | `true`: aplica migraciones al arrancar |
 | `DetrasDeProxy` | `true`: confía en `X-Forwarded-For` del proxy de Render para la IP real |
 

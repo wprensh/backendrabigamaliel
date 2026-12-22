@@ -22,9 +22,13 @@ services:
       # Render la genera; se consulta en Environment. También deriva la firma de las sesiones.
       - key: Administracion__ClaveApi
         generateValue: true
-      # Sitio que puede llamar a la API (GitHub Pages). Agregar __1 con el dominio propio cuando exista.
+      # Sitios que pueden llamar a la API: GitHub Pages y el dominio propio (con y sin www).
       - key: Cors__OrigenesPermitidos__0
         value: https://wprensh.github.io
+      - key: Cors__OrigenesPermitidos__1
+        value: https://rabigamaliel.org
+      - key: Cors__OrigenesPermitidos__2
+        value: https://www.rabigamaliel.org
       - key: Database__AplicarMigraciones
         value: "true"
       - key: DetrasDeProxy
@@ -35,4 +39,4 @@ services:
       - key: Push__ClavePrivada
         sync: false
       - key: Push__Asunto
-        value: https://wprensh.github.io/frontendrabigamaliel/   # Cambiar por el dominio propio cuando exista.
+        value: https://rabigamaliel.org
