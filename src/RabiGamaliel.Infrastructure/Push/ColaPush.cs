@@ -26,7 +26,7 @@ public sealed class OpcionesPush
     public string? ClavePrivada { get; init; }
 
     /// <summary>Contacto del remitente que exige el estándar VAPID: "mailto:..." o la URL del sitio.</summary>
-    public string Asunto { get; init; } = "https://wprensh.github.io/frontendrabigamaliel/";
+    public string Asunto { get; init; } = "https://rabigamaliel.org";
 
     public bool Configurado => !string.IsNullOrWhiteSpace(ClavePublica) && !string.IsNullOrWhiteSpace(ClavePrivada);
 }
